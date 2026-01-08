@@ -1,0 +1,9 @@
+google-generativeai
+transformers
+datasets
+accelerate
+peft
+bitsandbytes
+sentencepiece
+evaluate
+sacrebleu
